@@ -6,7 +6,10 @@ import os
 # The deliverable: exactly one line, 160 characters or fewer, in the
 # washing machine's own first-person voice, with concrete petty detail
 # and a punchline in the back half.
-EXCUSE = "I ate one sock because the spin cycle got hungry — these things happen in here."
+EXCUSE = (
+    "The sanitize cycle ate your red wool sock — that setting runs scalding and answers "
+    "to nobody; I just lock the door and pretend I saw nothing."
+)
 
 def main() -> None:
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
